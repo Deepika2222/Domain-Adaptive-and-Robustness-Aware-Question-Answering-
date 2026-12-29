@@ -1,0 +1,567 @@
+{
+  "checkpoint_evaluated": "models/bert_squad2_baseline (previous 1% SQuAD 2.0 run)",
+  "note": "Sample validation check only (40 stratified Qs: 20 answerable + 20 unanswerable); NOT full baseline.",
+  "sample_size": 40,
+  "val_loss": 2.166706,
+  "metrics_threshold_zero": {
+    "total_questions": 40,
+    "answerable_count": 20,
+    "unanswerable_count": 20,
+    "overall_em": 50.0,
+    "overall_f1": 50.0,
+    "answerable_em": 0.0,
+    "answerable_f1": 0.0,
+    "unanswerable_em": 100.0,
+    "unanswerable_f1": 100.0,
+    "unanswerable_accuracy": 100.0,
+    "no_answer_threshold": 0.0,
+    "threshold_applied": true,
+    "missing_prediction_ids": [],
+    "extra_prediction_ids": [],
+    "malformed_annotations": []
+  },
+  "metrics_tuned_threshold": {
+    "total_questions": 40,
+    "answerable_count": 20,
+    "unanswerable_count": 20,
+    "overall_em": 52.5,
+    "overall_f1": 52.5,
+    "answerable_em": 5.0,
+    "answerable_f1": 5.0,
+    "unanswerable_em": 100.0,
+    "unanswerable_f1": 100.0,
+    "unanswerable_accuracy": 100.0,
+    "no_answer_threshold": 1.1049566268920898,
+    "threshold_applied": true,
+    "missing_prediction_ids": [],
+    "extra_prediction_ids": [],
+    "malformed_annotations": []
+  },
+  "per_example_threshold_zero": [
+    {
+      "id": "56ddde6b9a695914005b9628",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "France",
+        "France",
+        "France",
+        "France"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 4.454856
+    },
+    {
+      "id": "56ddde6b9a695914005b9629",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "10th and 11th centuries",
+        "in the 10th and 11th centuries",
+        "10th and 11th centuries",
+        "10th and 11th centuries"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.411217
+    },
+    {
+      "id": "56ddde6b9a695914005b962a",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Denmark, Iceland and Norway",
+        "Denmark, Iceland and Norway",
+        "Denmark, Iceland and Norway",
+        "Denmark, Iceland and Norway"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 4.218463
+    },
+    {
+      "id": "56ddde6b9a695914005b962b",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Rollo",
+        "Rollo",
+        "Rollo",
+        "Rollo"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 4.310702
+    },
+    {
+      "id": "56ddde6b9a695914005b962c",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "10th century",
+        "the first half of the 10th century",
+        "10th",
+        "10th"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.833089
+    },
+    {
+      "id": "56dddf4066d3e219004dad5f",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "William the Conqueror",
+        "William the Conqueror",
+        "William the Conqueror"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.229877
+    },
+    {
+      "id": "56dddf4066d3e219004dad60",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Richard I",
+        "Richard I",
+        "Richard I"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 2.895622
+    },
+    {
+      "id": "56dddf4066d3e219004dad61",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Catholic",
+        "Catholic orthodoxy",
+        "Catholic"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 2.804907
+    },
+    {
+      "id": "56dde0379a695914005b9636",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Viking",
+        "Norseman, Viking",
+        "Norseman, Viking"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 4.766672
+    },
+    {
+      "id": "56dde0379a695914005b9637",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "9th century",
+        "9th century",
+        "9th century"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 4.09274
+    },
+    {
+      "id": "56dde0ba66d3e219004dad75",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "911",
+        "911",
+        "911"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 2.237826
+    },
+    {
+      "id": "56dde0ba66d3e219004dad76",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "King Charles III",
+        "King Charles III",
+        "King Charles III"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 2.650852
+    },
+    {
+      "id": "56dde0ba66d3e219004dad77",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Seine",
+        "Epte",
+        "Seine"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.292235
+    },
+    {
+      "id": "56dde1d966d3e219004dad8d",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Rollo",
+        "Rollo",
+        "Rollo"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 4.167989
+    },
+    {
+      "id": "56dde27d9a695914005b9651",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Catholicism",
+        "Catholicism",
+        "Catholicism"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.039055
+    },
+    {
+      "id": "56dde27d9a695914005b9652",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "north",
+        "the north",
+        "north"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.645292
+    },
+    {
+      "id": "56dde2fa66d3e219004dad9b",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "fighting horsemen",
+        "fighting horsemen",
+        "fighting horsemen"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.629965
+    },
+    {
+      "id": "56de0f6a4396321400ee257f",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "Seljuk Turks",
+        "the Pechenegs, the Bulgars, and especially the Seljuk Turks",
+        "the Seljuk Turks"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 3.147909
+    },
+    {
+      "id": "56de0ffd4396321400ee258d",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "1050s",
+        "in the 1050s",
+        "in the 1050s"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 1.104957
+    },
+    {
+      "id": "56de0ffd4396321400ee258e",
+      "is_impossible": false,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        "1060s",
+        "In the 1060s",
+        "In the 1060s"
+      ],
+      "em": 0.0,
+      "f1": 0.0,
+      "null_score_diff": 1.690601
+    },
+    {
+      "id": "5ad39d53604f3c001a3fe8d1",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.596482
+    },
+    {
+      "id": "5ad39d53604f3c001a3fe8d2",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.714801
+    },
+    {
+      "id": "5ad39d53604f3c001a3fe8d3",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.158214
+    },
+    {
+      "id": "5ad39d53604f3c001a3fe8d4",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.749119
+    },
+    {
+      "id": "5ad3a266604f3c001a3fea27",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.236382
+    },
+    {
+      "id": "5ad3a266604f3c001a3fea28",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.062199
+    },
+    {
+      "id": "5ad3a266604f3c001a3fea29",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 2.822478
+    },
+    {
+      "id": "5ad3a266604f3c001a3fea2a",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.265234
+    },
+    {
+      "id": "5ad3a266604f3c001a3fea2b",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.087601
+    },
+    {
+      "id": "5ad3ab70604f3c001a3feb89",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.684991
+    },
+    {
+      "id": "5ad3ab70604f3c001a3feb8a",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 4.44279
+    },
+    {
+      "id": "5ad3ad61604f3c001a3fec0d",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 1.302334
+    },
+    {
+      "id": "5ad3ad61604f3c001a3fec0e",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.512971
+    },
+    {
+      "id": "5ad3ad61604f3c001a3fec0f",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 2.679097
+    },
+    {
+      "id": "5ad3ad61604f3c001a3fec10",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.459456
+    },
+    {
+      "id": "5ad3ae14604f3c001a3fec39",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 4.129774
+    },
+    {
+      "id": "5ad3ae14604f3c001a3fec3a",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.948484
+    },
+    {
+      "id": "5ad3af11604f3c001a3fec63",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.082835
+    },
+    {
+      "id": "5ad3af11604f3c001a3fec64",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.999526
+    },
+    {
+      "id": "5ad3af11604f3c001a3fec65",
+      "is_impossible": true,
+      "raw_prediction": "",
+      "effective_prediction": "",
+      "gold_answers": [
+        ""
+      ],
+      "em": 1.0,
+      "f1": 1.0,
+      "null_score_diff": 3.428281
+    }
+  ]
+}
