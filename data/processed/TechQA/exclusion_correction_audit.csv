@@ -1,0 +1,12 @@
+record_id,split,doc_id,validation_category,final_decision,raw_modified,dropped_from_validated_file,reason
+DEV_Q014,dev,swg21138332,MISSING_ANSWER_TEXT,RETAIN_USING_OFFSETS,False,False,ANSWER field is empty '' but ANSWERABLE='Y' and official offsets point to a valid non-empty passage (official TechQA evaluation.py scores by offsets).
+DEV_Q029,dev,swg21496354,HTML_DETAG_URL_AND_BULLET_DIFF,RETAIN_USING_OFFSETS,False,False,training_dev_technotes.json retains inline [http://...] links and '*' bullet markers that were stripped in ANSWER; offsets are valid per TechQA README & evaluation.py.
+DEV_Q038,dev,swg21451229,WHITESPACE_ONLY_DIFF,RETAIN_USING_OFFSETS,False,False,Difference is strictly trailing/internal whitespace or newline formatting; identical token content.
+DEV_Q094,dev,swg21638268,MISSING_ANSWER_TEXT,RETAIN_USING_OFFSETS,False,False,ANSWER field is empty '' but ANSWERABLE='Y' and official offsets point to a valid non-empty passage (official TechQA evaluation.py scores by offsets).
+DEV_Q129,dev,swg21962588,HTML_DETAG_URL_DIFF,RETAIN_USING_OFFSETS,False,False,training_dev_technotes.json retains inline markdown URLs like [http://...] that were stripped in ANSWER; offsets are valid per TechQA README & evaluation.py.
+DEV_Q156,dev,swg21998655,HTML_DETAG_URL_DIFF,RETAIN_USING_OFFSETS,False,False,training_dev_technotes.json retains inline markdown URLs like [http://...] that were stripped in ANSWER; offsets are valid per TechQA README & evaluation.py.
+DEV_Q160,dev,swg21163875,FORMAT_BULLET_DIFF,RETAIN_USING_OFFSETS,False,False,Same text content and length; document['text'] retains '*' bullet markers replaced with spaces in ANSWER.
+DEV_Q180,dev,swg21964873,HTML_DETAG_URL_DIFF,RETAIN_USING_OFFSETS,False,False,training_dev_technotes.json retains inline markdown URLs like [http://...] that were stripped in ANSWER; offsets are valid per TechQA README & evaluation.py.
+DEV_Q291,dev,swg21639640,ANSWER_NOT_IN_PASSAGE,FLAG_EXCLUDE_STRICT_SPAN,False,False,Gold ANSWER text is not found verbatim in training_dev_technotes.json (possible revised technote version or annotation discrepancy). Do NOT silently alter or drop.
+DEV_Q300,dev,swg21438047,CASE_PUNCT_NORM_DIFF,RETAIN_USING_OFFSETS,False,False,Same length and tokens; ANSWER is lowercased with punctuation removed.
+DEV_Q303,dev,swg21690658,WHITESPACE_ONLY_DIFF,RETAIN_USING_OFFSETS,False,False,Difference is strictly trailing/internal whitespace or newline formatting; identical token content.

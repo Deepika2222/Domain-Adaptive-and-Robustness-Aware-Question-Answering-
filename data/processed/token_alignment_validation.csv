@@ -1,0 +1,19 @@
+dataset,model,checkpoint,split,max_length,doc_stride,max_query_length,examples,features,answerable_examples,answerable_covered,answerable_uncovered,answer_features_checked,exact_offset_slice_match,norm_decode_match,explained_subword_snaps,cls_unans_features,cls_overflow_features,alignment_failures
+SQuAD 2.0,bert,bert-base-uncased,train_1_percent,384,128,unbounded (SQuAD Qs short),1303,1321,868,868,0,871,869,743,2,439,11,0
+SQuAD 2.0,bert,bert-base-uncased,train_5_percent,384,128,unbounded (SQuAD Qs short),6516,6582,4377,4377,0,4390,4381,3800,9,2155,37,0
+SQuAD 2.0,bert,bert-base-uncased,train_10_percent,384,128,unbounded (SQuAD Qs short),13032,13164,8682,8682,0,8700,8682,7554,18,4391,73,0
+SQuAD 2.0,bert,bert-base-uncased,validation,384,128,unbounded (SQuAD Qs short),11873,12134,5928,5928,0,5953,5951,5223,2,6078,103,0
+SQuAD 2.0,roberta,roberta-base,train_1_percent,384,128,unbounded (SQuAD Qs short),1303,1320,868,868,0,870,854,869,1,440,10,0
+SQuAD 2.0,roberta,roberta-base,train_5_percent,384,128,unbounded (SQuAD Qs short),6516,6580,4377,4377,0,4389,4319,4381,8,2155,36,0
+SQuAD 2.0,roberta,roberta-base,train_10_percent,384,128,unbounded (SQuAD Qs short),13032,13164,8682,8682,0,8699,8573,8682,17,4390,75,0
+SQuAD 2.0,roberta,roberta-base,validation,384,128,unbounded (SQuAD Qs short),11873,12165,5928,5928,0,5952,5904,5950,2,6091,122,0
+SQuAD 2.0,deberta,microsoft/deberta-v3-base,train_1_percent,384,128,unbounded (SQuAD Qs short),1303,1316,868,868,0,870,69,869,1,439,7,0
+SQuAD 2.0,deberta,microsoft/deberta-v3-base,train_5_percent,384,128,unbounded (SQuAD Qs short),6516,6566,4377,4377,0,4385,345,4378,7,2153,28,0
+SQuAD 2.0,deberta,microsoft/deberta-v3-base,train_10_percent,384,128,unbounded (SQuAD Qs short),13032,13130,8682,8682,0,8692,654,8674,17,4382,56,0
+SQuAD 2.0,deberta,microsoft/deberta-v3-base,validation,384,128,unbounded (SQuAD Qs short),11873,12101,5928,5928,0,5951,364,5947,2,6060,90,0
+TechQA,bert,bert-base-uncased,train,384,128,128,600,3822,450,417,33,482,482,137,0,150,3190,0
+TechQA,bert,bert-base-uncased,dev,384,128,128,310,1503,160,150,10,182,182,60,0,150,1171,0
+TechQA,roberta,roberta-base,train,384,128,128,600,4073,450,411,39,487,487,487,0,150,3436,0
+TechQA,roberta,roberta-base,dev,384,128,128,310,1605,160,150,10,172,172,172,0,150,1283,0
+TechQA,deberta,microsoft/deberta-v3-base,train,384,128,128,600,3561,450,422,28,487,487,482,0,150,2924,0
+TechQA,deberta,microsoft/deberta-v3-base,dev,384,128,128,310,1420,160,149,11,175,175,172,0,150,1095,0

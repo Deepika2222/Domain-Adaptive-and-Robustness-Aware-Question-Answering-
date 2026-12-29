@@ -1,0 +1,122 @@
+{
+  "phase": "Phase 1 - Final Preprocessing and Tokenization Validation",
+  "completed_at": "2026-12-29T18:43:41.449186+00:00",
+  "raw_datasets_modified": false,
+  "models_validated": {
+    "bert": {
+      "checkpoint": "bert-base-uncased",
+      "hf_alias": "google-bert/bert-base-uncased",
+      "special_tokens_pair": 3
+    },
+    "roberta": {
+      "checkpoint": "roberta-base",
+      "hf_alias": "FacebookAI/roberta-base",
+      "special_tokens_pair": 4
+    },
+    "deberta": {
+      "checkpoint": "microsoft/deberta-v3-base",
+      "hf_alias": "microsoft/deberta-v3-base",
+      "config_discrepancy": "configs/model_config.yaml lists microsoft/deberta-base; all preprocessing notebooks and research_objectives.md use microsoft/deberta-v3-base.",
+      "special_tokens_pair": 3
+    }
+  },
+  "tokenization_config": {
+    "max_length": 384,
+    "doc_stride": 128,
+    "techqa_max_query_length": 128,
+    "padding": "max_length",
+    "truncation": "only_second",
+    "note": "configs/model_config.yaml still lists microsoft/deberta-base; all tokenization uses microsoft/deberta-v3-base."
+  },
+  "squad2": {
+    "raw_train": 130319,
+    "raw_validation": 11873,
+    "nested_subsets_verified": true,
+    "cross_split_overlap": {
+      "overlapping_ids": 0,
+      "overlapping_questions": 7,
+      "overlapping_contexts": 0
+    }
+  },
+  "techqa": {
+    "train_total": 600,
+    "train_exact_matches": 450,
+    "dev_total": 310,
+    "dev_exact_matches": 149,
+    "dev_non_exact_audited": 11,
+    "cross_split_overlap": {
+      "question_id_overlap": 0,
+      "full_question_text_overlap": 20,
+      "answer_document_id_overlap": 40,
+      "candidate_doc_id_overlap": 4671,
+      "unique_train_candidate_docs": 20777,
+      "unique_dev_candidate_docs": 12355,
+      "dapt_exclusion_note": "Exclude all dev candidate & answer DOC_IDS (12,355 unique IDs) from DAPT/TAPT pretraining text to prevent leakage."
+    },
+    "records_silently_dropped": 0,
+    "diagnostic_512_coverage": {
+      "bert": {
+        "train": {
+          "features": 2376,
+          "covered": 433,
+          "too_long": 5,
+          "fit_but_uncovered": 12,
+          "alignment_failures": 0
+        },
+        "dev": {
+          "features": 943,
+          "covered": 156,
+          "too_long": 1,
+          "fit_but_uncovered": 3,
+          "alignment_failures": 0
+        }
+      },
+      "roberta": {
+        "train": {
+          "features": 2516,
+          "covered": 433,
+          "too_long": 4,
+          "fit_but_uncovered": 13,
+          "alignment_failures": 0
+        },
+        "dev": {
+          "features": 1000,
+          "covered": 155,
+          "too_long": 0,
+          "fit_but_uncovered": 5,
+          "alignment_failures": 0
+        }
+      },
+      "deberta": {
+        "train": {
+          "features": 2245,
+          "covered": 439,
+          "too_long": 2,
+          "fit_but_uncovered": 9,
+          "alignment_failures": 0
+        },
+        "dev": {
+          "features": 905,
+          "covered": 159,
+          "too_long": 0,
+          "fit_but_uncovered": 1,
+          "alignment_failures": 0
+        }
+      }
+    }
+  },
+  "total_alignment_failures": 0,
+  "generated_artifacts": [
+    "data/processed/squad2/validation_metadata.json",
+    "data/processed/TechQA/offset_audit.csv",
+    "data/processed/TechQA/exclusion_correction_audit.csv",
+    "data/processed/TechQA/train_validated.parquet",
+    "data/processed/TechQA/dev_validated.parquet",
+    "data/processed/TechQA/tokenized/{bert,roberta,deberta}/{train,dev}.parquet",
+    "data/processed/TechQA/validation_metadata.json",
+    "data/processed/token_alignment_validation.csv",
+    "data/processed/dataset_summary.csv",
+    "data/processed/phase1_metadata.json",
+    "data/processed/PHASE1_VALIDATION_REPORT.md"
+  ]
+}

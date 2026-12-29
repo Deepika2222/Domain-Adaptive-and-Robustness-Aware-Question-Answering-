@@ -1,0 +1,5 @@
+dataset,split,total_records,answerable,unanswerable,retained_records,excluded_records,duplicate_ids,invalid_offsets,notes
+SQuAD 2.0,raw_train,130319,86821,43498,130319,0,0,0,Raw Parquet intact; zero nulls/offset errors.
+SQuAD 2.0,raw_validation,11873,5928,5945,11873,0,0,0,"Raw Parquet intact; multi-reference answers (20,302 spans for 5,928 answerable Qs)."
+TechQA,train,600,450,150,600,0,0,0,"Authoritative training_dev_technotes.json: 450/450 exact, 0 audited non-exact (0 missing docs, 0 out-of-range)."
+TechQA,dev,310,160,150,310,0,0,0,"Authoritative training_dev_technotes.json: 149/160 exact, 11 audited non-exact (0 missing docs, 0 out-of-range)."

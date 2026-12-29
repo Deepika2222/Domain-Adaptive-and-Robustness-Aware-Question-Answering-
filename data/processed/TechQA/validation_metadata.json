@@ -1,0 +1,262 @@
+{
+  "dataset": "TechQA",
+  "validated_at": "2026-12-29T18:43:29.332659+00:00",
+  "raw_data_modified": false,
+  "authoritative_document_source": "data/raw/TechQA/training_and_dev/training_dev_technotes.json (28,482 documents)",
+  "root_cause_of_legacy_step15_mismatches": "notebooks/02_data_preprocessing/techqa_preprocessing.ipynb parsed data/raw/TechQA/technote_corpus/technotes.id_title_text instead of the official training_dev_technotes.json file specified in data/raw/TechQA/README.txt. That alternate export had different detagging/lengths for 200/450 train and 71/160 dev answer documents, creating all 184 train mismatches, 16 train out-of-range offsets, and 59 extra dev mismatches.",
+  "official_evaluation_policy": "data/raw/TechQA/evaluation.py computes F1 using character offsets (DOCUMENT, START_OFFSET, END_OFFSET), not the ANSWER string.",
+  "splits": {
+    "train": {
+      "total": 600,
+      "answerable": 450,
+      "unanswerable": 150,
+      "malformed_no_answer": 0,
+      "missing_docs": 0,
+      "answer_doc_not_in_candidates": 0,
+      "out_of_range_offsets": 0,
+      "duplicate_ids": 0,
+      "duplicate_question_texts": 0,
+      "validation_categories": {
+        "EXACT_MATCH": 450,
+        "UNANSWERABLE_VERIFIED": 150
+      },
+      "final_decisions": {
+        "RETAIN_EXACT": 450,
+        "RETAIN_UNANSWERABLE": 150
+      },
+      "legacy_step15_span_status": {
+        "Document not found": 450,
+        "Unanswerable": 150
+      }
+    },
+    "dev": {
+      "total": 310,
+      "answerable": 160,
+      "unanswerable": 150,
+      "malformed_no_answer": 0,
+      "missing_docs": 0,
+      "answer_doc_not_in_candidates": 0,
+      "out_of_range_offsets": 0,
+      "duplicate_ids": 0,
+      "duplicate_question_texts": 0,
+      "validation_categories": {
+        "EXACT_MATCH": 149,
+        "UNANSWERABLE_VERIFIED": 150,
+        "MISSING_ANSWER_TEXT": 2,
+        "HTML_DETAG_URL_AND_BULLET_DIFF": 1,
+        "WHITESPACE_ONLY_DIFF": 2,
+        "HTML_DETAG_URL_DIFF": 3,
+        "FORMAT_BULLET_DIFF": 1,
+        "ANSWER_NOT_IN_PASSAGE": 1,
+        "CASE_PUNCT_NORM_DIFF": 1
+      },
+      "final_decisions": {
+        "RETAIN_EXACT": 149,
+        "RETAIN_UNANSWERABLE": 150,
+        "RETAIN_USING_OFFSETS": 10,
+        "FLAG_EXCLUDE_STRICT_SPAN": 1
+      },
+      "legacy_step15_span_status": {
+        "Document not found": 160,
+        "Unanswerable": 150
+      }
+    }
+  },
+  "cross_split_overlap": {
+    "question_id_overlap": 0,
+    "full_question_text_overlap": 20,
+    "answer_document_id_overlap": 40,
+    "candidate_doc_id_overlap": 4671,
+    "unique_train_candidate_docs": 20777,
+    "unique_dev_candidate_docs": 12355,
+    "dapt_exclusion_note": "Exclude all dev candidate & answer DOC_IDS (12,355 unique IDs) from DAPT/TAPT pretraining text to prevent leakage."
+  },
+  "audit_csv_rows": 11,
+  "records_silently_dropped": 0,
+  "tokenization_settings": {
+    "max_length": 384,
+    "stride": 128,
+    "max_query_length": 128,
+    "truncation": "only_second",
+    "padding": "max_length",
+    "note": "384 window retained per revised plan; max_query_length=128 added so questions >381 tokens do not crash or starve context."
+  },
+  "tokenized_validation_384": {
+    "bert": {
+      "train": {
+        "examples": 600,
+        "features": 3822,
+        "windows_per_example": 6.37,
+        "questions_capped_at_max_query_length": 108,
+        "answerable_examples": 450,
+        "answerable_covered_full_in_window": 417,
+        "answerable_too_long_for_384_window": 12,
+        "answerable_uncovered_despite_fitting": 21,
+        "flagged_answer_not_in_passage": 0,
+        "answer_features_checked": 482,
+        "exact_offset_slice_matches": 482,
+        "normalized_decode_matches": 137,
+        "cls_unanswerable_features": 150,
+        "cls_overflow_features": 3190,
+        "alignment_failures": 0,
+        "cls_token_id": 101,
+        "sep_token_id": 102,
+        "pad_token_id": 0
+      },
+      "dev": {
+        "examples": 310,
+        "features": 1503,
+        "windows_per_example": 4.848,
+        "questions_capped_at_max_query_length": 66,
+        "answerable_examples": 160,
+        "answerable_covered_full_in_window": 150,
+        "answerable_too_long_for_384_window": 4,
+        "answerable_uncovered_despite_fitting": 6,
+        "flagged_answer_not_in_passage": 1,
+        "answer_features_checked": 182,
+        "exact_offset_slice_matches": 182,
+        "normalized_decode_matches": 60,
+        "cls_unanswerable_features": 150,
+        "cls_overflow_features": 1171,
+        "alignment_failures": 0,
+        "cls_token_id": 101,
+        "sep_token_id": 102,
+        "pad_token_id": 0
+      }
+    },
+    "roberta": {
+      "train": {
+        "examples": 600,
+        "features": 4073,
+        "windows_per_example": 6.788,
+        "questions_capped_at_max_query_length": 113,
+        "answerable_examples": 450,
+        "answerable_covered_full_in_window": 411,
+        "answerable_too_long_for_384_window": 15,
+        "answerable_uncovered_despite_fitting": 24,
+        "flagged_answer_not_in_passage": 0,
+        "answer_features_checked": 487,
+        "exact_offset_slice_matches": 487,
+        "normalized_decode_matches": 487,
+        "cls_unanswerable_features": 150,
+        "cls_overflow_features": 3436,
+        "alignment_failures": 0,
+        "cls_token_id": 0,
+        "sep_token_id": 2,
+        "pad_token_id": 1
+      },
+      "dev": {
+        "examples": 310,
+        "features": 1605,
+        "windows_per_example": 5.177,
+        "questions_capped_at_max_query_length": 66,
+        "answerable_examples": 160,
+        "answerable_covered_full_in_window": 150,
+        "answerable_too_long_for_384_window": 4,
+        "answerable_uncovered_despite_fitting": 6,
+        "flagged_answer_not_in_passage": 1,
+        "answer_features_checked": 172,
+        "exact_offset_slice_matches": 172,
+        "normalized_decode_matches": 172,
+        "cls_unanswerable_features": 150,
+        "cls_overflow_features": 1283,
+        "alignment_failures": 0,
+        "cls_token_id": 0,
+        "sep_token_id": 2,
+        "pad_token_id": 1
+      }
+    },
+    "deberta": {
+      "train": {
+        "examples": 600,
+        "features": 3561,
+        "windows_per_example": 5.935,
+        "questions_capped_at_max_query_length": 101,
+        "answerable_examples": 450,
+        "answerable_covered_full_in_window": 422,
+        "answerable_too_long_for_384_window": 11,
+        "answerable_uncovered_despite_fitting": 17,
+        "flagged_answer_not_in_passage": 0,
+        "answer_features_checked": 487,
+        "exact_offset_slice_matches": 487,
+        "normalized_decode_matches": 482,
+        "cls_unanswerable_features": 150,
+        "cls_overflow_features": 2924,
+        "alignment_failures": 0,
+        "cls_token_id": 1,
+        "sep_token_id": 2,
+        "pad_token_id": 0
+      },
+      "dev": {
+        "examples": 310,
+        "features": 1420,
+        "windows_per_example": 4.581,
+        "questions_capped_at_max_query_length": 59,
+        "answerable_examples": 160,
+        "answerable_covered_full_in_window": 149,
+        "answerable_too_long_for_384_window": 4,
+        "answerable_uncovered_despite_fitting": 7,
+        "flagged_answer_not_in_passage": 1,
+        "answer_features_checked": 175,
+        "exact_offset_slice_matches": 175,
+        "normalized_decode_matches": 172,
+        "cls_unanswerable_features": 150,
+        "cls_overflow_features": 1095,
+        "alignment_failures": 0,
+        "cls_token_id": 1,
+        "sep_token_id": 2,
+        "pad_token_id": 0
+      }
+    }
+  },
+  "diagnostic_512_coverage": {
+    "bert": {
+      "train": {
+        "features": 2376,
+        "covered": 433,
+        "too_long": 5,
+        "fit_but_uncovered": 12,
+        "alignment_failures": 0
+      },
+      "dev": {
+        "features": 943,
+        "covered": 156,
+        "too_long": 1,
+        "fit_but_uncovered": 3,
+        "alignment_failures": 0
+      }
+    },
+    "roberta": {
+      "train": {
+        "features": 2516,
+        "covered": 433,
+        "too_long": 4,
+        "fit_but_uncovered": 13,
+        "alignment_failures": 0
+      },
+      "dev": {
+        "features": 1000,
+        "covered": 155,
+        "too_long": 0,
+        "fit_but_uncovered": 5,
+        "alignment_failures": 0
+      }
+    },
+    "deberta": {
+      "train": {
+        "features": 2245,
+        "covered": 439,
+        "too_long": 2,
+        "fit_but_uncovered": 9,
+        "alignment_failures": 0
+      },
+      "dev": {
+        "features": 905,
+        "covered": 159,
+        "too_long": 0,
+        "fit_but_uncovered": 1,
+        "alignment_failures": 0
+      }
+    }
+  }
+}
