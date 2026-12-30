@@ -1,0 +1,70 @@
+{
+  "baseline_run": {
+    "executed_run_scope": "1% SQuAD 2.0 training subset; full-data baseline not executed.",
+    "dataset": "SQuAD 2.0",
+    "training_split": "data/processed/squad2/train_1_percent.parquet",
+    "training_examples": 1303,
+    "validation_split": "data/processed/squad2/validation.parquet",
+    "validation_examples": 11873,
+    "model_identifier_in_executed_notebook": "bert-base-uncased",
+    "canonical_alias_named_in_unexecuted_training_script": "google-bert/bert-base-uncased",
+    "seed": 42,
+    "seed_initialization_caveat": "Notebook loads the QA model before setting seed 42, so QA-head initialization is not controlled by that seed.",
+    "epochs": 2,
+    "batch_size": 8,
+    "learning_rate": 3e-05,
+    "max_sequence_length": 384,
+    "sliding_window_stride": 128,
+    "device": "mps",
+    "epoch_losses": [
+      {
+        "epoch": 1,
+        "training_loss": 3.875,
+        "validation_loss": 2.6844
+      },
+      {
+        "epoch": 2,
+        "training_loss": 2.6475,
+        "validation_loss": 2.4848
+      }
+    ],
+    "checkpoint_selection": "Lowest validation loss; epoch 2 recorded lower validation loss.",
+    "training_duration_seconds": null,
+    "training_duration_status": "Not recorded in saved notebook outputs or a separate log."
+  },
+  "reproducibility_evidence": {
+    "seed_recorded_in_notebook": true,
+    "processed_subset_metadata_seed": 42,
+    "split_artifacts_fixed_and_saved": true,
+    "preprocessing": {
+      "max_sequence_length": 384,
+      "stride": 128,
+      "truncation": "only_second",
+      "padding": "max_length"
+    },
+    "run_specific_training_config_json": false,
+    "structured_training_log_json": false,
+    "checkpoint_load_local_only": true,
+    "checkpoint_load_result": "Loaded BertForQuestionAnswering and local fast tokenizer successfully.",
+    "inference_smoke_test": {
+      "input_question": "In what country is Normandy located?",
+      "gold_answer": "France",
+      "decoded_answer": "Carolingian-based cultures of West Francia",
+      "start_and_end_logits_finite": true,
+      "result": "Inference succeeded; decoded answer was incorrect."
+    },
+    "threshold_zero_metrics_recomputed": true,
+    "tuned_threshold_metrics_recomputed": false,
+    "full_validation_predictions_saved": false,
+    "full_data_checkpoint_exists": false
+  },
+  "checkpoint_files": [
+    "models/bert_squad2_baseline/config.json",
+    "models/bert_squad2_baseline/model.safetensors",
+    "models/bert_squad2_baseline/tokenizer.json",
+    "models/bert_squad2_baseline/tokenizer_config.json"
+  ],
+  "full_baseline_pending": true,
+  "training_rerun_started_during_audit": false,
+  "no_training_performed_during_audit": true
+}
