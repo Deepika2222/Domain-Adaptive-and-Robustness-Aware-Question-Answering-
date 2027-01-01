@@ -1,0 +1,1365 @@
+{
+  "config": {
+    "model_name": "bert-base-uncased",
+    "tokenizer_class": "BertTokenizer",
+    "is_fast": true,
+    "cls_token": "[CLS]",
+    "cls_token_id": 101,
+    "sep_token": "[SEP]",
+    "sep_token_id": 102,
+    "pad_token": "[PAD]",
+    "pad_token_id": 0,
+    "split": "train",
+    "input_parquet": "data/raw/squad_v2/train/0000.parquet",
+    "total_rows_target": 130319,
+    "max_length": 384,
+    "doc_stride": 128,
+    "chunk_size": 2000,
+    "use_token_type_ids": true,
+    "save_offsets": false,
+    "limit": null
+  },
+  "created_at": "2027-01-01T13:56:18.147592+00:00",
+  "completed_shards": {
+    "shard_0000.npz": {
+      "shard_idx": 0,
+      "row_start": 0,
+      "row_end": 2000,
+      "size_mb": 0.145,
+      "rss_mb": 474.91,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 2000,
+        "unanswerable_examples": 0,
+        "features": 2050,
+        "overflow_examples": 50,
+        "answerable_covered": 2000,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 41,
+        "cls_missing_count": 0,
+        "exact_char_checks": 2009,
+        "exact_char_matches": 1997
+      }
+    },
+    "shard_0001.npz": {
+      "shard_idx": 1,
+      "row_start": 2000,
+      "row_end": 4000,
+      "size_mb": 0.128,
+      "rss_mb": 485.95,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1652,
+        "unanswerable_examples": 348,
+        "features": 2036,
+        "overflow_examples": 28,
+        "answerable_covered": 1652,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 17,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1658,
+        "exact_char_matches": 1644
+      }
+    },
+    "shard_0002.npz": {
+      "shard_idx": 2,
+      "row_start": 4000,
+      "row_end": 6000,
+      "size_mb": 0.172,
+      "rss_mb": 492.02,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 2000,
+        "unanswerable_examples": 0,
+        "features": 2012,
+        "overflow_examples": 12,
+        "answerable_covered": 2000,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 11,
+        "cls_missing_count": 0,
+        "exact_char_checks": 2001,
+        "exact_char_matches": 1976
+      }
+    },
+    "shard_0003.npz": {
+      "shard_idx": 3,
+      "row_start": 6000,
+      "row_end": 8000,
+      "size_mb": 0.133,
+      "rss_mb": 501.7,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1660,
+        "unanswerable_examples": 340,
+        "features": 2038,
+        "overflow_examples": 38,
+        "answerable_covered": 1660,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 33,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1665,
+        "exact_char_matches": 1653
+      }
+    },
+    "shard_0004.npz": {
+      "shard_idx": 4,
+      "row_start": 8000,
+      "row_end": 10000,
+      "size_mb": 0.119,
+      "rss_mb": 508.25,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 932,
+        "unanswerable_examples": 1068,
+        "features": 2001,
+        "overflow_examples": 1,
+        "answerable_covered": 932,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 1,
+        "cls_missing_count": 0,
+        "exact_char_checks": 932,
+        "exact_char_matches": 925
+      }
+    },
+    "shard_0005.npz": {
+      "shard_idx": 5,
+      "row_start": 10000,
+      "row_end": 12000,
+      "size_mb": 0.139,
+      "rss_mb": 512.56,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1299,
+        "unanswerable_examples": 701,
+        "features": 2007,
+        "overflow_examples": 7,
+        "answerable_covered": 1299,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 4,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1302,
+        "exact_char_matches": 1290
+      }
+    },
+    "shard_0006.npz": {
+      "shard_idx": 6,
+      "row_start": 12000,
+      "row_end": 14000,
+      "size_mb": 0.116,
+      "rss_mb": 515.89,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 989,
+        "unanswerable_examples": 1011,
+        "features": 2010,
+        "overflow_examples": 10,
+        "answerable_covered": 989,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 4,
+        "cls_missing_count": 0,
+        "exact_char_checks": 990,
+        "exact_char_matches": 983
+      }
+    },
+    "shard_0007.npz": {
+      "shard_idx": 7,
+      "row_start": 14000,
+      "row_end": 16000,
+      "size_mb": 0.152,
+      "rss_mb": 518.58,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1568,
+        "unanswerable_examples": 432,
+        "features": 2000,
+        "overflow_examples": 0,
+        "answerable_covered": 1568,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 0,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1568,
+        "exact_char_matches": 1543
+      }
+    },
+    "shard_0008.npz": {
+      "shard_idx": 8,
+      "row_start": 16000,
+      "row_end": 18000,
+      "size_mb": 0.119,
+      "rss_mb": 521.55,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1326,
+        "unanswerable_examples": 674,
+        "features": 2004,
+        "overflow_examples": 4,
+        "answerable_covered": 1326,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 4,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1326,
+        "exact_char_matches": 1317
+      }
+    },
+    "shard_0009.npz": {
+      "shard_idx": 9,
+      "row_start": 18000,
+      "row_end": 20000,
+      "size_mb": 0.114,
+      "rss_mb": 522.69,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1084,
+        "unanswerable_examples": 916,
+        "features": 2000,
+        "overflow_examples": 0,
+        "answerable_covered": 1084,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 0,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1084,
+        "exact_char_matches": 1080
+      }
+    },
+    "shard_0010.npz": {
+      "shard_idx": 10,
+      "row_start": 20000,
+      "row_end": 22000,
+      "size_mb": 0.136,
+      "rss_mb": 524.47,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1495,
+        "unanswerable_examples": 505,
+        "features": 2000,
+        "overflow_examples": 0,
+        "answerable_covered": 1495,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 0,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1495,
+        "exact_char_matches": 1487
+      }
+    },
+    "shard_0011.npz": {
+      "shard_idx": 11,
+      "row_start": 22000,
+      "row_end": 24000,
+      "size_mb": 0.141,
+      "rss_mb": 524.03,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1769,
+        "unanswerable_examples": 231,
+        "features": 2010,
+        "overflow_examples": 10,
+        "answerable_covered": 1769,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 8,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1771,
+        "exact_char_matches": 1767
+      }
+    },
+    "shard_0012.npz": {
+      "shard_idx": 12,
+      "row_start": 24000,
+      "row_end": 26000,
+      "size_mb": 0.153,
+      "rss_mb": 526.34,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1837,
+        "unanswerable_examples": 163,
+        "features": 2030,
+        "overflow_examples": 29,
+        "answerable_covered": 1837,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 10,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1842,
+        "exact_char_matches": 1840
+      }
+    },
+    "shard_0013.npz": {
+      "shard_idx": 13,
+      "row_start": 26000,
+      "row_end": 28000,
+      "size_mb": 0.143,
+      "rss_mb": 528.72,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1545,
+        "unanswerable_examples": 455,
+        "features": 2015,
+        "overflow_examples": 15,
+        "answerable_covered": 1545,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 8,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1547,
+        "exact_char_matches": 1546
+      }
+    },
+    "shard_0014.npz": {
+      "shard_idx": 14,
+      "row_start": 28000,
+      "row_end": 30000,
+      "size_mb": 0.149,
+      "rss_mb": 529.75,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1890,
+        "unanswerable_examples": 110,
+        "features": 2005,
+        "overflow_examples": 5,
+        "answerable_covered": 1890,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 3,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1892,
+        "exact_char_matches": 1890
+      }
+    },
+    "shard_0015.npz": {
+      "shard_idx": 15,
+      "row_start": 30000,
+      "row_end": 32000,
+      "size_mb": 0.139,
+      "rss_mb": 538.66,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1268,
+        "unanswerable_examples": 732,
+        "features": 2015,
+        "overflow_examples": 15,
+        "answerable_covered": 1268,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 9,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1269,
+        "exact_char_matches": 1268
+      }
+    },
+    "shard_0016.npz": {
+      "shard_idx": 16,
+      "row_start": 32000,
+      "row_end": 34000,
+      "size_mb": 0.127,
+      "rss_mb": 547.17,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1033,
+        "unanswerable_examples": 967,
+        "features": 2020,
+        "overflow_examples": 20,
+        "answerable_covered": 1033,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 9,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1034,
+        "exact_char_matches": 1034
+      }
+    },
+    "shard_0017.npz": {
+      "shard_idx": 17,
+      "row_start": 34000,
+      "row_end": 36000,
+      "size_mb": 0.127,
+      "rss_mb": 556.84,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1020,
+        "unanswerable_examples": 980,
+        "features": 2010,
+        "overflow_examples": 10,
+        "answerable_covered": 1020,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 5,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1020,
+        "exact_char_matches": 1020
+      }
+    },
+    "shard_0018.npz": {
+      "shard_idx": 18,
+      "row_start": 36000,
+      "row_end": 38000,
+      "size_mb": 0.132,
+      "rss_mb": 568.44,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 976,
+        "unanswerable_examples": 1024,
+        "features": 2073,
+        "overflow_examples": 73,
+        "answerable_covered": 976,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 29,
+        "cls_missing_count": 0,
+        "exact_char_checks": 984,
+        "exact_char_matches": 984
+      }
+    },
+    "shard_0019.npz": {
+      "shard_idx": 19,
+      "row_start": 38000,
+      "row_end": 40000,
+      "size_mb": 0.167,
+      "rss_mb": 570.89,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1445,
+        "unanswerable_examples": 555,
+        "features": 2021,
+        "overflow_examples": 21,
+        "answerable_covered": 1445,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 14,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1451,
+        "exact_char_matches": 1448
+      }
+    },
+    "shard_0020.npz": {
+      "shard_idx": 20,
+      "row_start": 40000,
+      "row_end": 42000,
+      "size_mb": 0.153,
+      "rss_mb": 571.91,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1425,
+        "unanswerable_examples": 575,
+        "features": 2024,
+        "overflow_examples": 24,
+        "answerable_covered": 1425,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 9,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1430,
+        "exact_char_matches": 1428
+      }
+    },
+    "shard_0021.npz": {
+      "shard_idx": 21,
+      "row_start": 42000,
+      "row_end": 44000,
+      "size_mb": 0.142,
+      "rss_mb": 573.91,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1160,
+        "unanswerable_examples": 840,
+        "features": 2018,
+        "overflow_examples": 18,
+        "answerable_covered": 1160,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 14,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1164,
+        "exact_char_matches": 1162
+      }
+    },
+    "shard_0022.npz": {
+      "shard_idx": 22,
+      "row_start": 44000,
+      "row_end": 46000,
+      "size_mb": 0.15,
+      "rss_mb": 577.8,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1313,
+        "unanswerable_examples": 687,
+        "features": 2015,
+        "overflow_examples": 15,
+        "answerable_covered": 1313,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 8,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1315,
+        "exact_char_matches": 1311
+      }
+    },
+    "shard_0023.npz": {
+      "shard_idx": 23,
+      "row_start": 46000,
+      "row_end": 48000,
+      "size_mb": 0.147,
+      "rss_mb": 579.53,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1277,
+        "unanswerable_examples": 723,
+        "features": 2057,
+        "overflow_examples": 50,
+        "answerable_covered": 1277,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 29,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1284,
+        "exact_char_matches": 1283
+      }
+    },
+    "shard_0024.npz": {
+      "shard_idx": 24,
+      "row_start": 48000,
+      "row_end": 50000,
+      "size_mb": 0.113,
+      "rss_mb": 582.39,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1278,
+        "unanswerable_examples": 722,
+        "features": 2019,
+        "overflow_examples": 19,
+        "answerable_covered": 1278,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 8,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1279,
+        "exact_char_matches": 1279
+      }
+    },
+    "shard_0025.npz": {
+      "shard_idx": 25,
+      "row_start": 50000,
+      "row_end": 52000,
+      "size_mb": 0.177,
+      "rss_mb": 582.25,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1573,
+        "unanswerable_examples": 427,
+        "features": 2010,
+        "overflow_examples": 10,
+        "answerable_covered": 1573,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 8,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1575,
+        "exact_char_matches": 1572
+      }
+    },
+    "shard_0026.npz": {
+      "shard_idx": 26,
+      "row_start": 52000,
+      "row_end": 54000,
+      "size_mb": 0.152,
+      "rss_mb": 584.75,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1394,
+        "unanswerable_examples": 606,
+        "features": 2017,
+        "overflow_examples": 17,
+        "answerable_covered": 1394,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 11,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1398,
+        "exact_char_matches": 1397
+      }
+    },
+    "shard_0027.npz": {
+      "shard_idx": 27,
+      "row_start": 54000,
+      "row_end": 56000,
+      "size_mb": 0.145,
+      "rss_mb": 587.72,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1284,
+        "unanswerable_examples": 716,
+        "features": 2018,
+        "overflow_examples": 18,
+        "answerable_covered": 1284,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 6,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1286,
+        "exact_char_matches": 1283
+      }
+    },
+    "shard_0028.npz": {
+      "shard_idx": 28,
+      "row_start": 56000,
+      "row_end": 58000,
+      "size_mb": 0.154,
+      "rss_mb": 589.64,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1484,
+        "unanswerable_examples": 516,
+        "features": 2000,
+        "overflow_examples": 0,
+        "answerable_covered": 1484,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 0,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1484,
+        "exact_char_matches": 1481
+      }
+    },
+    "shard_0029.npz": {
+      "shard_idx": 29,
+      "row_start": 58000,
+      "row_end": 60000,
+      "size_mb": 0.139,
+      "rss_mb": 590.58,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1096,
+        "unanswerable_examples": 904,
+        "features": 2040,
+        "overflow_examples": 40,
+        "answerable_covered": 1096,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 18,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1100,
+        "exact_char_matches": 1095
+      }
+    },
+    "shard_0030.npz": {
+      "shard_idx": 30,
+      "row_start": 60000,
+      "row_end": 62000,
+      "size_mb": 0.171,
+      "rss_mb": 592.36,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1622,
+        "unanswerable_examples": 378,
+        "features": 2009,
+        "overflow_examples": 9,
+        "answerable_covered": 1622,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 5,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1626,
+        "exact_char_matches": 1622
+      }
+    },
+    "shard_0031.npz": {
+      "shard_idx": 31,
+      "row_start": 62000,
+      "row_end": 64000,
+      "size_mb": 0.136,
+      "rss_mb": 593.64,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1061,
+        "unanswerable_examples": 939,
+        "features": 2035,
+        "overflow_examples": 35,
+        "answerable_covered": 1061,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 15,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1066,
+        "exact_char_matches": 1066
+      }
+    },
+    "shard_0032.npz": {
+      "shard_idx": 32,
+      "row_start": 64000,
+      "row_end": 66000,
+      "size_mb": 0.127,
+      "rss_mb": 595.42,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 909,
+        "unanswerable_examples": 1091,
+        "features": 2006,
+        "overflow_examples": 6,
+        "answerable_covered": 909,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 1,
+        "cls_missing_count": 0,
+        "exact_char_checks": 911,
+        "exact_char_matches": 911
+      }
+    },
+    "shard_0033.npz": {
+      "shard_idx": 33,
+      "row_start": 66000,
+      "row_end": 68000,
+      "size_mb": 0.144,
+      "rss_mb": 596.27,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1314,
+        "unanswerable_examples": 686,
+        "features": 2020,
+        "overflow_examples": 20,
+        "answerable_covered": 1314,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 8,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1316,
+        "exact_char_matches": 1314
+      }
+    },
+    "shard_0034.npz": {
+      "shard_idx": 34,
+      "row_start": 68000,
+      "row_end": 70000,
+      "size_mb": 0.148,
+      "rss_mb": 599.52,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1247,
+        "unanswerable_examples": 753,
+        "features": 2044,
+        "overflow_examples": 44,
+        "answerable_covered": 1247,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 18,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1254,
+        "exact_char_matches": 1254
+      }
+    },
+    "shard_0035.npz": {
+      "shard_idx": 35,
+      "row_start": 70000,
+      "row_end": 72000,
+      "size_mb": 0.151,
+      "rss_mb": 610.14,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1254,
+        "unanswerable_examples": 746,
+        "features": 2082,
+        "overflow_examples": 72,
+        "answerable_covered": 1254,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 30,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1263,
+        "exact_char_matches": 1261
+      }
+    },
+    "shard_0036.npz": {
+      "shard_idx": 36,
+      "row_start": 72000,
+      "row_end": 74000,
+      "size_mb": 0.134,
+      "rss_mb": 611.14,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1229,
+        "unanswerable_examples": 771,
+        "features": 2000,
+        "overflow_examples": 0,
+        "answerable_covered": 1229,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 0,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1229,
+        "exact_char_matches": 1228
+      }
+    },
+    "shard_0037.npz": {
+      "shard_idx": 37,
+      "row_start": 74000,
+      "row_end": 76000,
+      "size_mb": 0.175,
+      "rss_mb": 615.16,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1654,
+        "unanswerable_examples": 346,
+        "features": 2010,
+        "overflow_examples": 10,
+        "answerable_covered": 1654,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 9,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1655,
+        "exact_char_matches": 1654
+      }
+    },
+    "shard_0038.npz": {
+      "shard_idx": 38,
+      "row_start": 76000,
+      "row_end": 78000,
+      "size_mb": 0.145,
+      "rss_mb": 617.67,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1251,
+        "unanswerable_examples": 749,
+        "features": 2024,
+        "overflow_examples": 19,
+        "answerable_covered": 1251,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 17,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1254,
+        "exact_char_matches": 1253
+      }
+    },
+    "shard_0039.npz": {
+      "shard_idx": 39,
+      "row_start": 78000,
+      "row_end": 80000,
+      "size_mb": 0.141,
+      "rss_mb": 621.09,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1070,
+        "unanswerable_examples": 930,
+        "features": 2039,
+        "overflow_examples": 39,
+        "answerable_covered": 1070,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 12,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1077,
+        "exact_char_matches": 1074
+      }
+    },
+    "shard_0040.npz": {
+      "shard_idx": 40,
+      "row_start": 80000,
+      "row_end": 82000,
+      "size_mb": 0.146,
+      "rss_mb": 621.0,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1237,
+        "unanswerable_examples": 763,
+        "features": 2054,
+        "overflow_examples": 35,
+        "answerable_covered": 1237,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 14,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1240,
+        "exact_char_matches": 1239
+      }
+    },
+    "shard_0041.npz": {
+      "shard_idx": 41,
+      "row_start": 82000,
+      "row_end": 84000,
+      "size_mb": 0.155,
+      "rss_mb": 622.84,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1426,
+        "unanswerable_examples": 574,
+        "features": 2044,
+        "overflow_examples": 44,
+        "answerable_covered": 1426,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 23,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1433,
+        "exact_char_matches": 1433
+      }
+    },
+    "shard_0042.npz": {
+      "shard_idx": 42,
+      "row_start": 84000,
+      "row_end": 86000,
+      "size_mb": 0.138,
+      "rss_mb": 626.14,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1120,
+        "unanswerable_examples": 880,
+        "features": 2023,
+        "overflow_examples": 23,
+        "answerable_covered": 1120,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 9,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1121,
+        "exact_char_matches": 1120
+      }
+    },
+    "shard_0043.npz": {
+      "shard_idx": 43,
+      "row_start": 86000,
+      "row_end": 88000,
+      "size_mb": 0.135,
+      "rss_mb": 626.84,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1054,
+        "unanswerable_examples": 946,
+        "features": 2002,
+        "overflow_examples": 2,
+        "answerable_covered": 1054,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 2,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1054,
+        "exact_char_matches": 1051
+      }
+    },
+    "shard_0044.npz": {
+      "shard_idx": 44,
+      "row_start": 88000,
+      "row_end": 90000,
+      "size_mb": 0.131,
+      "rss_mb": 629.84,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1053,
+        "unanswerable_examples": 947,
+        "features": 2009,
+        "overflow_examples": 9,
+        "answerable_covered": 1053,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 5,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1053,
+        "exact_char_matches": 1052
+      }
+    },
+    "shard_0045.npz": {
+      "shard_idx": 45,
+      "row_start": 90000,
+      "row_end": 92000,
+      "size_mb": 0.177,
+      "rss_mb": 630.61,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1593,
+        "unanswerable_examples": 407,
+        "features": 2061,
+        "overflow_examples": 51,
+        "answerable_covered": 1593,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 39,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1600,
+        "exact_char_matches": 1599
+      }
+    },
+    "shard_0046.npz": {
+      "shard_idx": 46,
+      "row_start": 92000,
+      "row_end": 94000,
+      "size_mb": 0.133,
+      "rss_mb": 631.75,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1057,
+        "unanswerable_examples": 943,
+        "features": 2013,
+        "overflow_examples": 13,
+        "answerable_covered": 1057,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 7,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1058,
+        "exact_char_matches": 1057
+      }
+    },
+    "shard_0047.npz": {
+      "shard_idx": 47,
+      "row_start": 94000,
+      "row_end": 96000,
+      "size_mb": 0.137,
+      "rss_mb": 635.55,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 886,
+        "unanswerable_examples": 1114,
+        "features": 2029,
+        "overflow_examples": 29,
+        "answerable_covered": 886,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 7,
+        "cls_missing_count": 0,
+        "exact_char_checks": 889,
+        "exact_char_matches": 888
+      }
+    },
+    "shard_0048.npz": {
+      "shard_idx": 48,
+      "row_start": 96000,
+      "row_end": 98000,
+      "size_mb": 0.15,
+      "rss_mb": 637.94,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1245,
+        "unanswerable_examples": 755,
+        "features": 2040,
+        "overflow_examples": 40,
+        "answerable_covered": 1245,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 14,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1251,
+        "exact_char_matches": 1250
+      }
+    },
+    "shard_0049.npz": {
+      "shard_idx": 49,
+      "row_start": 98000,
+      "row_end": 100000,
+      "size_mb": 0.145,
+      "rss_mb": 639.33,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1209,
+        "unanswerable_examples": 791,
+        "features": 2021,
+        "overflow_examples": 21,
+        "answerable_covered": 1209,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 9,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1211,
+        "exact_char_matches": 1211
+      }
+    },
+    "shard_0050.npz": {
+      "shard_idx": 50,
+      "row_start": 100000,
+      "row_end": 102000,
+      "size_mb": 0.146,
+      "rss_mb": 642.19,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1435,
+        "unanswerable_examples": 565,
+        "features": 2028,
+        "overflow_examples": 28,
+        "answerable_covered": 1435,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 11,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1438,
+        "exact_char_matches": 1438
+      }
+    },
+    "shard_0051.npz": {
+      "shard_idx": 51,
+      "row_start": 102000,
+      "row_end": 104000,
+      "size_mb": 0.143,
+      "rss_mb": 641.16,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1275,
+        "unanswerable_examples": 725,
+        "features": 2039,
+        "overflow_examples": 37,
+        "answerable_covered": 1275,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 20,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1281,
+        "exact_char_matches": 1280
+      }
+    },
+    "shard_0052.npz": {
+      "shard_idx": 52,
+      "row_start": 104000,
+      "row_end": 106000,
+      "size_mb": 0.148,
+      "rss_mb": 642.69,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1332,
+        "unanswerable_examples": 668,
+        "features": 2002,
+        "overflow_examples": 2,
+        "answerable_covered": 1332,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 1,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1332,
+        "exact_char_matches": 1331
+      }
+    },
+    "shard_0053.npz": {
+      "shard_idx": 53,
+      "row_start": 106000,
+      "row_end": 108000,
+      "size_mb": 0.144,
+      "rss_mb": 645.16,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1347,
+        "unanswerable_examples": 653,
+        "features": 2010,
+        "overflow_examples": 10,
+        "answerable_covered": 1347,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 4,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1348,
+        "exact_char_matches": 1348
+      }
+    },
+    "shard_0054.npz": {
+      "shard_idx": 54,
+      "row_start": 108000,
+      "row_end": 110000,
+      "size_mb": 0.14,
+      "rss_mb": 646.23,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1341,
+        "unanswerable_examples": 659,
+        "features": 2015,
+        "overflow_examples": 15,
+        "answerable_covered": 1341,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 13,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1343,
+        "exact_char_matches": 1341
+      }
+    },
+    "shard_0055.npz": {
+      "shard_idx": 55,
+      "row_start": 110000,
+      "row_end": 112000,
+      "size_mb": 0.147,
+      "rss_mb": 649.66,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1400,
+        "unanswerable_examples": 600,
+        "features": 2052,
+        "overflow_examples": 52,
+        "answerable_covered": 1400,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 30,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1405,
+        "exact_char_matches": 1403
+      }
+    },
+    "shard_0056.npz": {
+      "shard_idx": 56,
+      "row_start": 112000,
+      "row_end": 114000,
+      "size_mb": 0.154,
+      "rss_mb": 650.94,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1415,
+        "unanswerable_examples": 585,
+        "features": 2020,
+        "overflow_examples": 20,
+        "answerable_covered": 1415,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 13,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1417,
+        "exact_char_matches": 1417
+      }
+    },
+    "shard_0057.npz": {
+      "shard_idx": 57,
+      "row_start": 114000,
+      "row_end": 116000,
+      "size_mb": 0.117,
+      "rss_mb": 650.17,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1064,
+        "unanswerable_examples": 936,
+        "features": 2000,
+        "overflow_examples": 0,
+        "answerable_covered": 1064,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 0,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1064,
+        "exact_char_matches": 1060
+      }
+    },
+    "shard_0058.npz": {
+      "shard_idx": 58,
+      "row_start": 116000,
+      "row_end": 118000,
+      "size_mb": 0.14,
+      "rss_mb": 650.34,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1144,
+        "unanswerable_examples": 856,
+        "features": 2021,
+        "overflow_examples": 21,
+        "answerable_covered": 1144,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 10,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1144,
+        "exact_char_matches": 1144
+      }
+    },
+    "shard_0059.npz": {
+      "shard_idx": 59,
+      "row_start": 118000,
+      "row_end": 120000,
+      "size_mb": 0.164,
+      "rss_mb": 651.42,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1421,
+        "unanswerable_examples": 579,
+        "features": 2028,
+        "overflow_examples": 28,
+        "answerable_covered": 1421,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 24,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1425,
+        "exact_char_matches": 1425
+      }
+    },
+    "shard_0060.npz": {
+      "shard_idx": 60,
+      "row_start": 120000,
+      "row_end": 122000,
+      "size_mb": 0.164,
+      "rss_mb": 654.23,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1554,
+        "unanswerable_examples": 446,
+        "features": 2025,
+        "overflow_examples": 25,
+        "answerable_covered": 1554,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 12,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1557,
+        "exact_char_matches": 1554
+      }
+    },
+    "shard_0061.npz": {
+      "shard_idx": 61,
+      "row_start": 122000,
+      "row_end": 124000,
+      "size_mb": 0.13,
+      "rss_mb": 656.7,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1169,
+        "unanswerable_examples": 831,
+        "features": 2010,
+        "overflow_examples": 10,
+        "answerable_covered": 1169,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 2,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1172,
+        "exact_char_matches": 1171
+      }
+    },
+    "shard_0062.npz": {
+      "shard_idx": 62,
+      "row_start": 124000,
+      "row_end": 126000,
+      "size_mb": 0.172,
+      "rss_mb": 658.47,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1765,
+        "unanswerable_examples": 235,
+        "features": 2018,
+        "overflow_examples": 18,
+        "answerable_covered": 1765,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 7,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1767,
+        "exact_char_matches": 1767
+      }
+    },
+    "shard_0063.npz": {
+      "shard_idx": 63,
+      "row_start": 126000,
+      "row_end": 128000,
+      "size_mb": 0.137,
+      "rss_mb": 661.42,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1100,
+        "unanswerable_examples": 900,
+        "features": 2005,
+        "overflow_examples": 5,
+        "answerable_covered": 1100,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 5,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1100,
+        "exact_char_matches": 1098
+      }
+    },
+    "shard_0064.npz": {
+      "shard_idx": 64,
+      "row_start": 128000,
+      "row_end": 130000,
+      "size_mb": 0.144,
+      "rss_mb": 663.62,
+      "stats": {
+        "examples": 2000,
+        "answerable_examples": 1445,
+        "unanswerable_examples": 555,
+        "features": 2022,
+        "overflow_examples": 22,
+        "answerable_covered": 1445,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 16,
+        "cls_missing_count": 0,
+        "exact_char_checks": 1446,
+        "exact_char_matches": 1445
+      }
+    },
+    "shard_0065.npz": {
+      "shard_idx": 65,
+      "row_start": 130000,
+      "row_end": 130319,
+      "size_mb": 0.029,
+      "rss_mb": 660.69,
+      "stats": {
+        "examples": 319,
+        "answerable_examples": 51,
+        "unanswerable_examples": 268,
+        "features": 319,
+        "overflow_examples": 0,
+        "answerable_covered": 51,
+        "uncovered_answerable_count": 0,
+        "out_of_window_ans_features": 0,
+        "cls_missing_count": 0,
+        "exact_char_checks": 51,
+        "exact_char_matches": 51
+      }
+    }
+  },
+  "totals": {
+    "examples": 130319,
+    "answerable_examples": 86821,
+    "unanswerable_examples": 43498,
+    "features": 131754,
+    "overflow_examples": 1373,
+    "answerable_covered": 86821,
+    "uncovered_answerable_count": 0,
+    "out_of_window_ans_features": 733,
+    "cls_missing_count": 0,
+    "exact_char_checks": 87006,
+    "exact_char_matches": 86793,
+    "num_shards": 66,
+    "alignment_failures": 0
+  },
+  "invalid_spans": [],
+  "completed_at": "2027-01-01T13:56:34.884594+00:00",
+  "elapsed_seconds": 16.77,
+  "rss_start_mb": 287.48,
+  "peak_rss_mb": 663.62
+}
