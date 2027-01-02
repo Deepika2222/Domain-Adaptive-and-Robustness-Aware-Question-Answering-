@@ -1,0 +1,30 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.347791,
+    "val_loss": 0.980426,
+    "overall_em": 73.1239,
+    "overall_f1": 75.8889,
+    "answerable_em": 65.3846,
+    "answerable_f1": 70.9226,
+    "unanswerable_em": 80.841,
+    "unanswerable_accuracy": 80.841,
+    "no_answer_threshold": 1.128307819366455,
+    "epoch_duration_seconds": 25238.53,
+    "rss_mb": 609.03
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.711289,
+    "val_loss": 1.16806,
+    "overall_em": 75.3643,
+    "overall_f1": 78.2356,
+    "answerable_em": 69.7706,
+    "answerable_f1": 75.5215,
+    "unanswerable_em": 80.942,
+    "unanswerable_accuracy": 80.942,
+    "no_answer_threshold": -4.177033185958862,
+    "epoch_duration_seconds": 40667.46,
+    "rss_mb": 590.38
+  }
+]
